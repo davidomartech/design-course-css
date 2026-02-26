@@ -62,8 +62,11 @@ body {
 
   p {
     color: #878787;
+    max-width: 30ch;
+    margin: 0 auto;
     font-size: 1.4rem;
     text-align: center;
+    margin-top: 1rem;
     span {
       font-weight: bold;
     }
@@ -77,5 +80,28 @@ body {
     background-color: #7000ff;
     font-weight: bold;
     border: none;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .stats {
+    margin-left: 8rem;
+    margin-right: 8rem;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 52px;
+    article {
+      flex: 1;
+    }
+    .stats-cta {
+      flex-basis: 100%;
+    }
+    .stats-total {
+      flex-direction: row;
+      flex: 3;
+      div {
+        flex: 1;
+      }
+    }
   }
 }
