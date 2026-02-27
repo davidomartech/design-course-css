@@ -105,3 +105,19 @@ body {
     }
   }
 }
+
+@media screen and (min-width: 1440px) {
+  .stats {
+    max-width: 1650px;
+    margin: 0 auto;
+    gap: 2.4rem;
+
+    .stats-total {
+      flex: 2;
+      justify-content: space-between;
+    }
+  }
+  .stats .stats-cta {
+    flex-basis: 0;
+  }
+}
